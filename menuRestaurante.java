@@ -23,9 +23,6 @@ public class menuRestaurante {
 
         if (opcion == 1){
             Platos.platos();
-            System.out.println("factura: " + factura);
-            menuRestaurante.main(args);
-            
         }
     }
 }
